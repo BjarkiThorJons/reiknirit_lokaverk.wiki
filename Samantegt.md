@@ -1,0 +1,1 @@
+allt gekk vel. En það var soldið vesen að vinna með cacheið í memoizationinu, það var orðið soldið flókið því ég geymdi mjög mikið af upplýsingum í því.
